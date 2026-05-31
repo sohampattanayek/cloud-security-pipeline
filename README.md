@@ -30,7 +30,7 @@ The system operates as a decoupled, asynchronous log ingestion framework process
 
 ### 🐳 DevOps & Infrastructure Optimization
 * **Docker Orchestration:** Multi-stage image architecture built on isolated alpine footprints to significantly shrink runtime vectors and prevent target exposure.
-* **GitHub Actions CI/CD:** Continuous Integration pipelines automatically validate syntax, run structural builds, and check type declarations on every unified branch push*
+* **GitHub Actions CI/CD:** Continuous Integration pipelines automatically validate syntax, run structural builds, and check type declarations on every unified branch push
 
 <img width="2134" height="496" alt="PIPELINE" src="https://github.com/user-attachments/assets/33a1935d-655d-4ae2-9364-0a67e4182c05" />
 
